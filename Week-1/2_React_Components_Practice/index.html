@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141812" />
+    <meta name="description" content="A calm space to collect things you're learning." />
+    <title>Fieldnotes — Learning Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="top">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Fieldnotes home">
+          <span class="brand__mark" aria-hidden="true">✦</span>
+          <span>Fieldnotes</span>
+        </a>
+        <nav class="topbar__nav" aria-label="Main navigation">
+          <a class="topbar__link topbar__link--active" href="#library">My library</a>
+          <a class="topbar__link" href="#add-learning">Add a note</a>
+        </nav>
+        <div class="topbar__progress" aria-label="Weekly learning progress">
+          <span class="topbar__progress-label">WEEKLY PROGRESS</span>
+          <span class="progress-track"><span id="progress-bar"></span></span>
+          <span class="topbar__progress-value" id="progress-value">33%</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="welcome">
+          <div class="welcome__copy">
+            <span class="eyebrow"><span class="eyebrow__dot"></span> YOUR SPACE TO GROW</span>
+            <h1>A little learning<br />goes a <em>long way.</em></h1>
+            <p>Keep the things you’re curious about close.<br class="desktop-break" /> Come back whenever you’re ready.</p>
+          </div>
+          <div class="welcome__note" aria-hidden="true">
+            <span class="welcome__note-star">✳</span>
+            <span class="welcome__note-text">Stay curious.<br />Take your time.</span>
+            <span class="welcome__note-line"></span>
+            <span class="welcome__note-caption">A NOTE TO SELF</span>
+          </div>
+          <span class="welcome__decoration" aria-hidden="true">✳</span>
+        </section>
+
+        <div class="content-grid">
+          <section class="library" id="library">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">YOUR COLLECTION</span>
+                <h2>Learning library <span class="count-badge" id="note-count">3</span></h2>
+              </div>
+              <div class="filters" aria-label="Filter learning notes">
+                <button class="button button--filter-active" type="button" data-filter="all" aria-pressed="true">All notes</button>
+                <button class="button button--filter" type="button" data-filter="in-progress" aria-pressed="false">In progress</button>
+                <button class="button button--filter" type="button" data-filter="completed" aria-pressed="false">Completed</button>
+              </div>
+            </div>
+
+            <div class="card-list" id="card-list" aria-live="polite">
+              <article class="learning-card" data-completed="false">
+                <div class="learning-card__icon learning-card__icon--peach" aria-hidden="true">✳</div>
+                <div class="learning-card__body">
+                  <div class="learning-card__meta"><span class="category">Design</span><span class="learning-card__duration">12 min read</span></div>
+                  <h3>Designing with constraints</h3>
+                  <p>A few thoughtful limits can turn an overwhelming blank page into a surprisingly clear direction.</p>
+                  <div class="learning-card__bottom">
+                    <span class="status"><span class="status__dot"></span><span class="status__label">In progress</span></span>
+                    <div class="learning-card__actions">
+                      <button class="button button--quiet card-action" type="button" data-action="toggle">Mark done</button>
+                      <button class="button button--quiet card-action card-action--delete" type="button" data-action="remove">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="learning-card" data-completed="false">
+                <div class="learning-card__icon learning-card__icon--blue" aria-hidden="true">↗</div>
+                <div class="learning-card__body">
+                  <div class="learning-card__meta"><span class="category">Writing</span><span class="learning-card__duration">8 min read</span></div>
+                  <h3>Small interfaces, big feelings</h3>
+                  <p>Microcopy is the tiny conversation happening between your product and the people using it.</p>
+                  <div class="learning-card__bottom">
+                    <span class="status"><span class="status__dot"></span><span class="status__label">In progress</span></span>
+                    <div class="learning-card__actions">
+                      <button class="button button--quiet card-action" type="button" data-action="toggle">Mark done</button>
+                      <button class="button button--quiet card-action card-action--delete" type="button" data-action="remove">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="learning-card learning-card--completed" data-completed="true">
+                <div class="learning-card__icon learning-card__icon--green" aria-hidden="true">☼</div>
+                <div class="learning-card__body">
+                  <div class="learning-card__meta"><span class="category">Life</span><span class="learning-card__duration">5 min read</span></div>
+                  <h3>A calmer way to plan your week</h3>
+                  <p>A gentle planning ritual for making room for the work that matters—and the rest that does too.</p>
+                  <div class="learning-card__bottom">
+                    <span class="status status--done"><span class="status__dot"></span><span class="status__label">Completed</span></span>
+                    <div class="learning-card__actions">
+                      <button class="button button--quiet card-action" type="button" data-action="toggle">Undo</button>
+                      <button class="button button--quiet card-action card-action--delete" type="button" data-action="remove">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="empty-state" id="empty-state" hidden>
+              <span aria-hidden="true">✳</span>
+              <h3>Nothing here just yet</h3>
+              <p>Add a learning note or choose another filter.</p>
+            </div>
+          </section>
+
+          <aside class="add-panel" id="add-learning">
+            <div class="add-panel__heading">
+              <span class="eyebrow">MAKE IT YOURS</span>
+              <h2>Add a learning<br />note <span aria-hidden="true">✳</span></h2>
+              <p>Save something you want to explore. Big ideas welcome, tiny ones too.</p>
+            </div>
+            <form class="add-form" id="add-form">
+              <label class="field field--wide">
+                <span>What are you learning?</span>
+                <input name="title" placeholder="e.g. The art of giving feedback" maxlength="70" required />
+              </label>
+              <div class="add-form__row">
+                <label class="field">
+                  <span>Topic</span>
+                  <select name="category">
+                    <option>Design</option>
+                    <option>Development</option>
+                    <option>Writing</option>
+                    <option>Business</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Time to spend</span>
+                  <input name="duration" placeholder="e.g. 20 min" maxlength="20" required />
+                </label>
+              </div>
+              <label class="field">
+                <span>A little context <span class="field__optional">· optional</span></span>
+                <textarea name="description" placeholder="What are you curious about?" rows="3" maxlength="180"></textarea>
+              </label>
+              <button class="button button--primary add-form__submit" type="submit">
+                Add to my library <span aria-hidden="true">↗</span>
+              </button>
+            </form>
+            <div class="add-panel__footnote"><span aria-hidden="true">✦</span> Your next small step starts here.</div>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>Made for curious minds.</span>
+        <span><span id="footer-count">3</span> notes in your library</span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+
+    <script>
+      const cardList = document.querySelector("#card-list");
+      const emptyState = document.querySelector("#empty-state");
+      let activeFilter = "all";
+
+      function updateDashboard() {
+        const cards = [...cardList.querySelectorAll(".learning-card")];
+        const completed = cards.filter((card) => card.dataset.completed === "true").length;
+        const progress = cards.length ? Math.round((completed / cards.length) * 100) : 0;
+        document.querySelector("#note-count").textContent = cards.length;
+        document.querySelector("#footer-count").textContent = cards.length;
+        document.querySelector("#progress-value").textContent = `${progress}%`;
+        document.querySelector("#progress-bar").style.width = `${progress}%`;
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const isCompleted = card.dataset.completed === "true";
+          const visible = activeFilter === "all" ||
+            (activeFilter === "completed" && isCompleted) ||
+            (activeFilter === "in-progress" && !isCompleted);
+          card.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+
+        emptyState.hidden = visibleCount > 0;
+      }
+
+      document.querySelector(".filters").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-filter]");
+        if (!button) return;
+        activeFilter = button.dataset.filter;
+        document.querySelectorAll("[data-filter]").forEach((filterButton) => {
+          const selected = filterButton === button;
+          filterButton.setAttribute("aria-pressed", String(selected));
+          filterButton.className = `button ${selected ? "button--filter-active" : "button--filter"}`;
+        });
+        updateDashboard();
+      });
+
+      cardList.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-action]");
+        if (!button) return;
+        const card = button.closest(".learning-card");
+
+        if (button.dataset.action === "remove") {
+          card.remove();
+        } else {
+          const completed = card.dataset.completed !== "true";
+          card.dataset.completed = String(completed);
+          card.classList.toggle("learning-card--completed", completed);
+          card.querySelector(".status").classList.toggle("status--done", completed);
+          card.querySelector(".status__label").textContent = completed ? "Completed" : "In progress";
+          button.textContent = completed ? "Undo" : "Mark done";
+        }
+        updateDashboard();
+      });
+
+      document.querySelector("#add-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const form = event.currentTarget;
+        const values = new FormData(form);
+        const category = values.get("category");
+        const styles = {
+          Design: ["✳", "peach"],
+          Development: ["⌘", "blue"],
+          Writing: ["↗", "green"],
+          Business: ["◒", "yellow"],
+          Other: ["✦", "lavender"],
+        };
+        const [icon, tone] = styles[category] || styles.Other;
+        const card = document.createElement("article");
+        card.className = "learning-card";
+        card.dataset.completed = "false";
+
+        const iconElement = document.createElement("div");
+        iconElement.className = `learning-card__icon learning-card__icon--${tone}`;
+        iconElement.setAttribute("aria-hidden", "true");
+        iconElement.textContent = icon;
+
+        const body = document.createElement("div");
+        body.className = "learning-card__body";
+        const meta = document.createElement("div");
+        meta.className = "learning-card__meta";
+        const categoryElement = document.createElement("span");
+        categoryElement.className = "category";
+        categoryElement.textContent = category;
+        const duration = document.createElement("span");
+        duration.className = "learning-card__duration";
+        duration.textContent = values.get("duration").trim();
+        meta.append(categoryElement, duration);
+
+        const title = document.createElement("h3");
+        title.textContent = values.get("title").trim();
+        const description = document.createElement("p");
+        description.textContent = values.get("description").trim() || "A new idea to explore, one small step at a time.";
+
+        const bottom = document.createElement("div");
+        bottom.className = "learning-card__bottom";
+        const status = document.createElement("span");
+        status.className = "status";
+        status.innerHTML = '<span class="status__dot"></span><span class="status__label">In progress</span>';
+        const actions = document.createElement("div");
+        actions.className = "learning-card__actions";
+        const toggle = document.createElement("button");
+        toggle.className = "button button--quiet card-action";
+        toggle.type = "button";
+        toggle.dataset.action = "toggle";
+        toggle.textContent = "Mark done";
+        const remove = document.createElement("button");
+        remove.className = "button button--quiet card-action card-action--delete";
+        remove.type = "button";
+        remove.dataset.action = "remove";
+        remove.textContent = "Remove";
+        actions.append(toggle, remove);
+        bottom.append(status, actions);
+        body.append(meta, title, description, bottom);
+        card.append(iconElement, body);
+        cardList.prepend(card);
+        form.reset();
+        updateDashboard();
+      });
+
+      updateDashboard();
+    </script>
+  </body>
+</html>

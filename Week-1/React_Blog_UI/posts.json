@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "The quiet art of noticing",
+    "excerpt": "A slower walk, an open mind, and the small details that make an ordinary day feel extraordinary.",
+    "category": "Mindful living",
+    "author": "Maya Chen",
+    "date": "May 18, 2025",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "Sunlight filtering through a quiet forest"
+  },
+  {
+    "id": 2,
+    "title": "A home that grows with you",
+    "excerpt": "Interior designer Oliver James shares a refreshingly human approach to making a space your own.",
+    "category": "Design",
+    "author": "Oliver James",
+    "date": "May 14, 2025",
+    "readTime": "8 min read",
+    "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "Warm, thoughtfully decorated living room"
+  },
+  {
+    "id": 3,
+    "title": "The ritual of making something",
+    "excerpt": "On getting your hands messy, letting go of the outcome, and finding joy in the process.",
+    "category": "Creativity",
+    "author": "Sofia Rivera",
+    "date": "May 09, 2025",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "Artist's desk with colorful paints and brushes"
+  },
+  {
+    "id": 4,
+    "title": "What the garden teaches us",
+    "excerpt": "Patience isn't passive. A few lessons in trust, change, and tending to what matters.",
+    "category": "Mindful living",
+    "author": "Maya Chen",
+    "date": "May 02, 2025",
+    "readTime": "7 min read",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "Lush green plants growing in a sunlit garden"
+  },
+  {
+    "id": 5,
+    "title": "A city made for wandering",
+    "excerpt": "Skip the itinerary. The best way to know a place is to leave room for a little detour.",
+    "category": "Travel",
+    "author": "Theo Martin",
+    "date": "April 26, 2025",
+    "readTime": "9 min read",
+    "image": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "Quiet European street at blue hour"
+  },
+  {
+    "id": 6,
+    "title": "Gathering around the table",
+    "excerpt": "A good meal is about more than what's on the plate. It's the time we make for each other.",
+    "category": "Food & culture",
+    "author": "Amara Okafor",
+    "date": "April 19, 2025",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85",
+    "imageAlt": "A colorful meal shared around a table"
+  }
+]

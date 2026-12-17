@@ -13,3 +13,10 @@ Developed a full-stack e-commerce web application that allows users to register,
 - Product management (Add, Edit, Delete).
 - Order status management.
 - REST API integration.
+## Live Demo
+
+[Visit ShopEase – Live Website](https://skill-nexis-ecommerce.vercel.app)
+
+## Backend API
+
+[View Products API](https://skill-nexis.onrender.com/api/products)

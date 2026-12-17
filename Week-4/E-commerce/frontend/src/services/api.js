@@ -1,4 +1,3 @@
-
 import axios from "axios";
 
 const API = axios.create({
@@ -8,7 +7,6 @@ const API = axios.create({
   },
 });
 
-// Automatically attach login token to requests
 API.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
 

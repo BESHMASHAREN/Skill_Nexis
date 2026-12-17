@@ -1,0 +1,96 @@
+
+.navbar {
+  width: 100%;
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #18233b;
+  text-decoration: none;
+}
+
+.nav-logo span {
+  color: #f27a45;
+}
+
+.nav-links,
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #465168;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #f27a45;
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #465168;
+  font-size: 14px;
+}
+
+.nav-login,
+.nav-logout,
+.nav-cart {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-login {
+  background: #18233b;
+  color: white;
+}
+
+.nav-logout {
+  background: #fff0e9;
+  color: #e66b36;
+}
+
+.nav-cart {
+  background: #f27a45;
+  color: white;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 15px 4%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links,
+  .nav-actions {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
